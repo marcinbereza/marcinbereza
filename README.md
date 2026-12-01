@@ -1,4 +1,14 @@
-**Data Analyst & Aspiring Data Engineer** focused on building end-to-end data pipelines—from scraping and collecting data from non-obvious sources, through cleaning, modeling, and ETL/ELT transformations, to visual analytics and actionable insights.
+# Marcin Bereza
+
+### **`Data Analyst & Aspiring Data Engineer`**
+
+I build end-to-end data pipelines—from scraping and collecting data from non-obvious sources, through cleaning, modeling, and ETL/ELT transformations, to visual analytics and actionable insights.
+
+### 🔍 What I Do
+- **Data Acquisition & Scraping:** Extracting structured datasets from dynamic websites and APIs using asynchronous and browser-based workflows.
+- **ETL / ELT & Data Modeling:** Designing multi-stage data transformations, unifying schemas, optimizing storage, and preparing clean analytical datasets.
+- **Analysis, ML & Visualization:** Exploring patterns, running statistical and machine learning models, and translating raw metrics into clear visual stories.
+- **Full-Stack & Deployment Basics:** Building lightweight web interfaces and packaging workflows into reproducible environments.
 
 <h3 align="left">Languages:</h3>
     <a href="https://www.python.org" target="_blank" rel="noreferrer">
