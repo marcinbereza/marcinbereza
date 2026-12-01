@@ -10,6 +10,33 @@ I build end-to-end data pipelines—from scraping and collecting data from non-o
 - **Analysis, ML & Visualization:** Exploring patterns, running statistical and machine learning models, and translating raw metrics into clear visual stories.
 - **Full-Stack & Deployment Basics:** Building lightweight web interfaces.
 
+### 📌 Featured Projects
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <h1>🚆</h1>
+      <bd><a href="https://github.com/marcinbereza/passenger-information-system">Passenger Information System</a></bd>
+      <p align="left">
+        Scraped 205 transit timetables into a NoSQL database, implemented the RAPTOR routing algorithm using optimized numerical structures, and built a UI for route planning and accessibility analysis.
+      </p>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h1>🏪</h1>
+      <bd><a href="https://github.com/marcinbereza/bike-shop-sales-dashboard">Bike Shop Sales Analytics</a></bd>
+      <p align="left">
+        Generated a synthetic dataset from scraped retail inventory and Polish demographic data, built an ETL pipeline and star-schema model in Power Query, and designed a dynamic sales dashboard.
+      </p>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h1>🚲</h1>
+      <bd><a href="https://github.com/marcinbereza/analysis-of-city-bike-sharing">Wrocław City Bike Rental Analysis</a></bd>
+      <p align="left">
+        Collected rental and station datasets through extensive ETL transformations, then used statistical analysis, visualizations and graph to identify user profiles, station usage patterns and recommendations.
+      </p>
+    </td>
+  </tr>
+</table>
+
 ### 🛠️ Tech Stack
 #### **Languages & Frontend**:
 <a href="https://www.python.org" target="_blank" rel="noreferrer">
@@ -97,35 +124,6 @@ I build end-to-end data pipelines—from scraping and collecting data from non-o
 <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
   <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
 </a>
-
-
-### 📌 Featured Projects
-<table>
-  <tr>
-    <td width="33%" align="center" valign="top">
-      <h1>🚆</h1>
-      <bd><a href="https://github.com/marcinbereza/passenger-information-system">Passenger Information System</a></bd>
-      <p align="left">
-        Scraped 205 transit timetables into a NoSQL database, implemented the RAPTOR routing algorithm using optimized numerical structures, and built a UI for route planning and accessibility analysis.
-      </p>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <h1>🏪</h1>
-      <bd><a href="https://github.com/marcinbereza/bike-shop-sales-dashboard">Bike Shop Sales Analytics</a></bd>
-      <p align="left">
-        Generated a synthetic dataset from scraped retail inventory and Polish demographic data, built an ETL pipeline and star-schema model in Power Query, and designed a dynamic sales dashboard.
-      </p>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <h1>🚲</h1>
-      <bd><a href="https://github.com/marcinbereza/analysis-of-city-bike-sharing">Wrocław City Bike Rental Analysis</a></bd>
-      <p align="left">
-        Collected rental and station datasets through extensive ETL transformations, then used statistical analysis, visualizations and graph to identify user profiles, station usage patterns and recommendations.
-      </p>
-    </td>
-  </tr>
-</table>
-
 
 ---
 
