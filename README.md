@@ -16,7 +16,10 @@ I build end-to-end data pipelines—from scraping and collecting data from non-o
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
 </a>
 <a href="https://www.r-project.org/" target="_blank" rel="noreferrer">
-  <img src="https://www.r-project.org/Rlogo.png" alt="python" width="40" height="40"/>
+  <img src="https://www.r-project.org/Rlogo.png" alt="r" width="40" height="40"/>
+</a>
+<a href="https://www.oracle.com/database/technologies/appdev/plsql.html" target="_blank" rel="noreferrer">
+  <img src="https://www.oracle.com/a/ocom/img/pl-sql.svg" alt="plsql" width="40" height="40"/>
 </a>
 
 #### **Data Engineering, Scraping & Backend**:
@@ -69,4 +72,14 @@ I build end-to-end data pipelines—from scraping and collecting data from non-o
 <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
 </a>
+
+
+### 🚀 Currently Exploring & Next Steps
+I'm actively expanding my stack toward large-scale data processing, orchestration, and cloud analytics:
+- **Big Data & Distributed Processing:** `Polars`, `Apache Spark` / `PySpark`
+- **Orchestration & Data Quality:** `Apache Airflow`, `dbt` (data build tool)
+- **Cloud Platforms:** `Google Cloud Platform (GCP)`
+
+
+
 
