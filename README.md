@@ -36,6 +36,7 @@ I build end-to-end data pipelines—from scraping and collecting data from non-o
 </a>
 
 #### **Data Engineering, Scraping & Backend**:
+- `requests`
 - `BeautifulSoup`
 <a href="https://github.com/SeleniumHQ" target="_blank" rel="noreferrer">
   <img src="https://avatars.githubusercontent.com/u/983927?s=200&v=4" alt="selenium" width="40" height="40"/>
@@ -47,7 +48,10 @@ I build end-to-end data pipelines—from scraping and collecting data from non-o
   <img src="https://assets.streamlinehq.com/image/private/w_300,h_300,ar_1/f_auto/v1/icons/logos/flask-qvsfwhwywucb6zv0d7ce.png/flask-1byb2jlw6nwim4nx2248xg.png?_a=DATAiZAAZAA0" alt="flask" width="40" height="40"/>
 </a>
 
-#### **Data Analysis, ML & Visualization liblaries**:
+#### **Data Analysis, ML & Visualization**:
+<a href="https://www.microsoft.com/pl-pl/power-platform/products/power-bi" target="_blank" rel="noreferrer">
+  <img src="https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/1068058-Icon-PowerBI?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=96&hei=96&qlt=100&fit=constrain" alt="powerbi" width="40" height="40"/>
+</a>
 <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer">
   <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/>
 </a>
