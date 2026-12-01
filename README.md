@@ -36,7 +36,6 @@ I build end-to-end data pipelines—from scraping and collecting data from non-o
 </a>
 
 #### **Data Engineering, Scraping & Backend**:
-- `BeautifulSoup`
 <a href="https://requests.readthedocs.io/" target="_blank" rel="noreferrer">
   <img src="https://upload.wikimedia.org/wikipedia/commons/a/aa/Requests_Python_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="requests" width="40" height="40"/>
 </a>
@@ -83,6 +82,12 @@ I build end-to-end data pipelines—from scraping and collecting data from non-o
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> 
 
 #### **Tools**:
+<a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer">
+  <img src="https://code.visualstudio.com/assets/branding/code-stable.png" alt="vscode" width="40" height="40"/>
+</a>
+<a href="https://colab.research.google.com/" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/dark/colab-color.png" alt="colab" height="40"/>
+</a>
 <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/>
 </a>
@@ -104,7 +109,7 @@ I'm actively expanding my stack toward large-scale data processing, orchestratio
   <img src="https://spark.apache.org/images/spark-logo-rev.svg" alt="pyspark" width="40" height="40"/>
 </a>
 
-#### **Orchestration & Data Quality:** `Apache Airflow`, `dbt` (data build tool)
+#### **Orchestration & Data Quality:** `Apache Airflow`, `dbt` (data build tool), `Apache Kafka`
 <a href="https://airflow.apache.org/" target="_blank" rel="noreferrer">
   <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/apache-airflow.svg" alt="airflow" width="40" height="40"/>
 </a>
@@ -115,12 +120,15 @@ I'm actively expanding my stack toward large-scale data processing, orchestratio
   <img src="https://kafka.apache.org/logos/kafka-logo-tall.png" alt="kafka" width="40" height="40"/>
 </a>
 
-#### **Cloud Platforms:** `Google Cloud Platform (GCP)`, `Amazon Web Services (AWS)`
+#### **Cloud Platforms:** `Google Cloud Platform (GCP)`, `Amazon Web Services (AWS)`, `Snowflake`
 <a href="https://cloud.google.com/" target="_blank" rel="noreferrer">
-  <img src="https://www.gstatic.com/bricks/image/720624ce-2196-48d4-9963-a31aa86bdfbc.webp" alt="gcp" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/dark/googlecloud-color.png" alt="gcp" width="40" height="40"/>
 </a>
 <a href="https://aws.amazon.com/" target="_blank" rel="noreferrer">
   <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/dark/aws-color.png" alt="aws" width="40" height="40"/>
+</a>
+<a href="https://www.snowflake.com/" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/dark/snowflake-color.png" alt="snowflake" width="40" height="40"/>
 </a>
 
 
