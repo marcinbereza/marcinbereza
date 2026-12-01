@@ -86,19 +86,33 @@ I build end-to-end data pipelines—from scraping and collecting data from non-o
 <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer">
   <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/>
 </a>
+<a href="https://numpy.org/" target="_blank" rel="noreferrer">
+  <img src="https://numpy.org/images/logo.svg" alt="numpy" width="40" height="40"/>
+</a>
+<a href="https://scipy.org/" target="_blank" rel="noreferrer">
+  <img src="https://scipy.org/images/logo.svg" alt="scipy" width="40" height="40"/>
+</a>
+
 <a href="https://matplotlib.org/" target="_blank" rel="noreferrer">
   <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Matplotlib_icon.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="matplotlib" width="40" height="40"/>
 </a>
 <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer">
   <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/>
 </a>
+<a href="https://python-visualization.github.io/folium/" target="_blank" rel="noreferrer">
+  <img src="https://python-visualization.github.io/folium/latest/_images/folium_logo.png" alt="folium" height="40"/>
+</a>
+<a href="https://networkx.org/" target="_blank" rel="noreferrer">
+  <img src="https://icon.icepanel.io/Technology/svg/NetworkX.svg" alt="networkx" height="40"/>
+</a>
+
 <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer">
   <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/>
 </a>
 <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer">
   <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/>
 </a>
-    
+
 #### **Databases**:
 <a href="https://www.oracle.com/" target="_blank" rel="noreferrer">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/>
