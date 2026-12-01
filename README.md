@@ -105,6 +105,17 @@ I'm actively expanding my stack toward large-scale data processing, orchestratio
 </a>
 
 #### **Orchestration & Data Quality:** `Apache Airflow`, `dbt` (data build tool)
+<a href="https://airflow.apache.org/" target="_blank" rel="noreferrer">
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/apache-airflow.svg" alt="airflow" width="40" height="40"/>
+</a>
+<a href="https://www.getdbt.com/" target="_blank" rel="noreferrer">
+  <img src="https://assets.streamlinehq.com/image/private/w_300,h_300,ar_1/f_auto/v1/icons/3/dbt-icon-sefw4nnptjlk5lk13atgvm.png/dbt-icon-2yxlz1fvy25mvn5scgnlw.png" alt="" width="40" height="40"/>
+</a>
+<a href="https://kafka.apache.org/" target="_blank" rel="noreferrer">
+  <img src="https://kafka.apache.org/logos/kafka-logo-tall.png" alt="kafka" width="40" height="40"/>
+</a>
+
+
 #### **Cloud Platforms:** `Google Cloud Platform (GCP)`
 
 
