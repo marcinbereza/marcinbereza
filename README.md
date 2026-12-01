@@ -8,7 +8,7 @@ I build end-to-end data pipelines—from scraping and collecting data from non-o
 - **Data Acquisition & Scraping:** Extracting structured datasets from dynamic websites and APIs using asynchronous and browser-based workflows.
 - **ETL / ELT & Data Modeling:** Designing multi-stage data transformations, unifying schemas, optimizing storage, and preparing clean analytical datasets.
 - **Analysis, ML & Visualization:** Exploring patterns, running statistical and machine learning models, and translating raw metrics into clear visual stories.
-- **Full-Stack & Deployment Basics:** Building lightweight web interfaces and packaging workflows into reproducible environments.
+- **Full-Stack & Deployment Basics:** Building lightweight web interfaces.
 
 ### 🛠️ Tech Stack
 #### **Languages & Frontend**:
@@ -39,6 +39,9 @@ I build end-to-end data pipelines—from scraping and collecting data from non-o
 - `BeautifulSoup`
 <a href="https://requests.readthedocs.io/" target="_blank" rel="noreferrer">
   <img src="https://upload.wikimedia.org/wikipedia/commons/a/aa/Requests_Python_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="requests" width="40" height="40"/>
+</a>
+<a href="https://beautiful-soup-4.readthedocs.io/" target="_blank" rel="noreferrer">
+  <img src="https://miro.medium.com/v2/resize:fit:1100/format:webp/1*UY8Ew9W6VR6wwnU9kavWvg.jpeg" alt="bs4" height="40"/>
 </a>
 <a href="https://github.com/SeleniumHQ" target="_blank" rel="noreferrer">
   <img src="https://avatars.githubusercontent.com/u/983927?s=200&v=4" alt="selenium" width="40" height="40"/>
@@ -93,9 +96,16 @@ I build end-to-end data pipelines—from scraping and collecting data from non-o
 
 ### 🚀 Currently Exploring & Next Steps
 I'm actively expanding my stack toward large-scale data processing, orchestration, and cloud analytics:
-- **Big Data & Distributed Processing:** `Polars`, `Apache Spark` / `PySpark`
-- **Orchestration & Data Quality:** `Apache Airflow`, `dbt` (data build tool)
-- **Cloud Platforms:** `Google Cloud Platform (GCP)`
+#### **Big Data & Distributed Processing:**
+<a href="https://github.com/pola-rs" target="_blank" rel="noreferrer">
+  <img src="https://avatars.githubusercontent.com/u/83768144?s=200&v=4" alt="polars" width="40" height="40"/>
+</a>
+<a href="https://spark.apache.org/docs/latest/api/python/index.html" target="_blank" rel="noreferrer">
+  <img src="https://spark.apache.org/images/spark-logo-rev.svg" alt="pyspark" width="40" height="40"/>
+</a>
+
+#### **Orchestration & Data Quality:** `Apache Airflow`, `dbt` (data build tool)
+#### **Cloud Platforms:** `Google Cloud Platform (GCP)`
 
 
 
