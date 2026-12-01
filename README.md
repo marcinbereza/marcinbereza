@@ -99,6 +99,36 @@ I build end-to-end data pipelines—from scraping and collecting data from non-o
 </a>
 
 
+### 📌 Featured Projects
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <h1>🚆</h1>
+      <bd><a href="https://github.com/marcinbereza/passenger-information-system">Passenger Information System</a></bd>
+      <p align="left">
+        Scraped 205 transit timetables into a NoSQL database, implemented the RAPTOR routing algorithm using optimized numerical structures, and built a UI for route planning and accessibility analysis.
+      </p>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h1>🏪</h1>
+      <bd><a href="https://github.com/marcinbereza/bike-shop-sales-dashboard">Bike Shop Sales Analytics</a></bd>
+      <p align="left">
+        Generated a synthetic dataset from scraped retail inventory and Polish demographic data, built an ETL pipeline and star-schema model in Power Query, and designed a dynamic sales dashboard.
+      </p>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h1>🚲</h1>
+      <bd><a href="https://github.com/marcinbereza/analysis-of-city-bike-sharing">Wrocław City Bike Rental Analysis</a></bd>
+      <p align="left">
+        Collected rental and station datasets through extensive ETL transformations, then used statistical analysis, visualizations and graph to identify user profiles, station usage patterns and recommendations.
+      </p>
+    </td>
+  </tr>
+</table>
+
+
+---
+
 ### 🚀 Currently Exploring & Next Steps
 I'm actively expanding my stack toward large-scale data processing, orchestration, and cloud analytics:
 #### **Big Data & Distributed Processing:** `Polars`, `PySpark`
@@ -130,7 +160,5 @@ I'm actively expanding my stack toward large-scale data processing, orchestratio
 <a href="https://www.snowflake.com/" target="_blank" rel="noreferrer">
   <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/dark/snowflake-color.png" alt="snowflake" width="40" height="40"/>
 </a>
-
-
 
 
