@@ -11,7 +11,7 @@ I build end-to-end data pipelines—from scraping and collecting data from non-o
 - **Full-Stack & Deployment Basics:** Building lightweight web interfaces and packaging workflows into reproducible environments.
 
 ### 🛠️ Tech Stack
-#### **Languages**:
+#### **Languages & Frontend**:
 <a href="https://www.python.org" target="_blank" rel="noreferrer">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
 </a>
@@ -21,9 +21,31 @@ I build end-to-end data pipelines—from scraping and collecting data from non-o
 <a href="https://www.oracle.com/database/technologies/appdev/plsql.html" target="_blank" rel="noreferrer">
   <img src="https://www.oracle.com/a/ocom/img/pl-sql.svg" alt="plsql" width="40" height="40"/>
 </a>
+</br>
+<a href="https://reactjs.org/" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
+</a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
+</a>
+<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
+</a>
+<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
+</a>
 
 #### **Data Engineering, Scraping & Backend**:
-- `BeautifulSoup`, `Selenium`, `aiohttp`, `Flask`
+- `BeautifulSoup`
+<a href="https://github.com/SeleniumHQ" target="_blank" rel="noreferrer">
+  <img src="https://avatars.githubusercontent.com/u/983927?s=200&v=4" alt="selenium" width="40" height="40"/>
+</a>
+<a href="https://github.com/aio-libs/aiohttp" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/aio-libs/aiohttp/master/docs/aiohttp-plain.svg" alt="aiohttp" width="40" height="40"/>
+</a>
+<a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer">
+  <img src="https://assets.streamlinehq.com/image/private/w_300,h_300,ar_1/f_auto/v1/icons/logos/flask-qvsfwhwywucb6zv0d7ce.png/flask-1byb2jlw6nwim4nx2248xg.png?_a=DATAiZAAZAA0" alt="flask" width="40" height="40"/>
+</a>
 
 #### **Data Analysis, ML & Visualization liblaries**:
 <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer">
@@ -48,19 +70,6 @@ I build end-to-end data pipelines—from scraping and collecting data from non-o
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/>
 </a>
 
-#### Frontend:
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
-</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-</a>
-<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-</a>
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-</a>
 
 <h3 align="left">Tools:</h3>
 <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
