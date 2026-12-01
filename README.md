@@ -36,8 +36,10 @@ I build end-to-end data pipelines—from scraping and collecting data from non-o
 </a>
 
 #### **Data Engineering, Scraping & Backend**:
-- `requests`
 - `BeautifulSoup`
+<a href="https://requests.readthedocs.io/" target="_blank" rel="noreferrer">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/a/aa/Requests_Python_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="requests" width="40" height="40"/>
+</a>
 <a href="https://github.com/SeleniumHQ" target="_blank" rel="noreferrer">
   <img src="https://avatars.githubusercontent.com/u/983927?s=200&v=4" alt="selenium" width="40" height="40"/>
 </a>
