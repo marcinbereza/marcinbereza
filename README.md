@@ -80,7 +80,7 @@ I build end-to-end data pipelines—from scraping and collecting data from non-o
 </a>
 
 - `asyncio`
-- `multiprocessing`
+
 
 #### **Data Analysis, ML & Visualization**:
 <a href="https://www.microsoft.com/pl-pl/power-platform/products/power-bi" target="_blank" rel="noreferrer">
@@ -91,9 +91,6 @@ I build end-to-end data pipelines—from scraping and collecting data from non-o
 </a>
 <a href="https://numpy.org/" target="_blank" rel="noreferrer">
   <img src="https://numpy.org/images/logo.svg" alt="numpy" width="40" height="40"/>
-</a>
-<a href="https://scipy.org/" target="_blank" rel="noreferrer">
-  <img src="https://scipy.org/images/logo.svg" alt="scipy" width="40" height="40"/>
 </a>
 
 <a href="https://matplotlib.org/" target="_blank" rel="noreferrer">
@@ -115,6 +112,9 @@ I build end-to-end data pipelines—from scraping and collecting data from non-o
 <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer">
   <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/>
 </a>
+
+- `multiprocessing`
+
 
 #### **Databases**:
 <a href="https://www.oracle.com/" target="_blank" rel="noreferrer">
