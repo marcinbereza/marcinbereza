@@ -72,6 +72,9 @@ I build end-to-end data pipelines—from scraping and collecting data from non-o
 <a href="https://github.com/SeleniumHQ" target="_blank" rel="noreferrer">
   <img src="https://avatars.githubusercontent.com/u/983927?s=200&v=4" alt="selenium" width="40" height="40"/>
 </a>
+<a href="https://playwright.dev/python/docs/intro" target="_blank" rel="noreferrer">
+  <img src="https://playwright.dev/python/img/playwright-logo.svg" alt="playwright" width="40" height="40"/>
+</a>
 <a href="https://github.com/aio-libs/aiohttp" target="_blank" rel="noreferrer">
   <img src="https://raw.githubusercontent.com/aio-libs/aiohttp/master/docs/aiohttp-plain.svg" alt="aiohttp" width="40" height="40"/>
 </a>
